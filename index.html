@@ -62,15 +62,19 @@
             
             <label>📋 Form Fotoğrafı (Doldurduğunuz kağıt bakım formu — Opsiyonel):</label>
             <div class="file-upload-container">
-                <label class="file-upload-label" for="fotoInputForm">📸 Kamerayı Aç / Fotoğraf Seç</label>
+                <label class="file-upload-label" for="fotoInputForm">Kamerayı aç</label>
                 <input type="file" id="fotoInputForm" accept="image/*" capture="environment" onchange="fotoSecildi(event,'form')">
+                <label class="file-upload-label" for="fotoInputFormGaleri">Galeriden seç</label>
+                <input type="file" id="fotoInputFormGaleri" accept="image/*" onchange="fotoSecildi(event,'form')">
                 <img id="foto-onizleme-form" alt="Seçilen Form Fotoğrafı">
             </div>
 
             <label>🔧 Makina Fotoğrafı (Bakım yapılan makinenin/parçanın kendisi — Opsiyonel):</label>
             <div class="file-upload-container">
-                <label class="file-upload-label" for="fotoInputMakina">📸 Kamerayı Aç / Fotoğraf Seç</label>
+                <label class="file-upload-label" for="fotoInputMakina">Kamerayı aç</label>
                 <input type="file" id="fotoInputMakina" accept="image/*" capture="environment" onchange="fotoSecildi(event,'makina')">
+                <label class="file-upload-label" for="fotoInputMakinaGaleri">Galeriden seç</label>
+                <input type="file" id="fotoInputMakinaGaleri" accept="image/*" onchange="fotoSecildi(event,'makina')">
                 <img id="foto-onizleme-makina" alt="Seçilen Makina Fotoğrafı">
             </div>
 
